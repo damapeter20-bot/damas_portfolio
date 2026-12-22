@@ -1,1 +1,31 @@
-/* You can add global styles to this file, and also import other style files */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  margin: 0;
+  background: #08111f;
+  color: #eef3f8;
+  font-family: 'DM Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+a {
+  font: inherit;
+}
+
+::selection {
+  background: #38d6c4;
+  color: #07131e;
+}
+
+:focus-visible {
+  outline: 2px solid #38d6c4;
+  outline-offset: 4px;
+}
